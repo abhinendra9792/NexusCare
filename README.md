@@ -1,13 +1,32 @@
-# NexusCare: Intelligent Care Coordination
+<div align="center">
 
-NexusCare turns unstructured healthcare **administrative** information (notes, voice input, PDFs, and service inquiries) into structured records that a person reviews and approves.
+# 🩺 NexusCare: Intelligent Care Coordination
 
-> **Academic prototype for a Generative AI course.** Use fictional data only.
-> NexusCare is **not** a clinical decision system. It does not diagnose, prescribe, triage medical urgency, or book real appointments. Every AI output is a draft until a staff member approves it.
+**AI-Powered Healthcare Administrative Workflow & Human-in-the-Loop Review System**
+
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nexus-care-blond.vercel.app)
+[![API](https://img.shields.io/badge/API-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://nexuscare-z3z8.onrender.com/docs)
+[![Frontend](https://img.shields.io/badge/REACT-VITE-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Backend](https://img.shields.io/badge/FASTAPI-PYTHON-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Database](https://img.shields.io/badge/POSTGRESQL-NEON-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://neon.tech/)
+[![AI](https://img.shields.io/badge/AI-GOOGLE%20GEMINI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![License](https://img.shields.io/badge/LICENSE-MIT-10B981?style=for-the-badge)](LICENSE)
+
+[Live App](https://nexus-care-blond.vercel.app) · [API Docs](https://nexuscare-z3z8.onrender.com/docs) · [Report Bug](https://github.com/abhinendra9792/NexusCare/issues)
+
+</div>
 
 ---
 
-## Features
+## 📌 Overview
+
+**NexusCare** turns unstructured healthcare **administrative** information (patient notes, voice input, PDFs, and service inquiries) into structured records that a staff member reviews and approves.
+
+> **Disclaimer:** Academic prototype for a Generative AI course. Use fictional data only. NexusCare is **not** a clinical decision system—it does not diagnose, prescribe, triage medical urgency, or book real appointments. Every AI output remains a draft until reviewed and approved by staff.
+
+---
+
+## ✨ Features
 
 | Module | Input | AI output | Human review |
 |---|---|---|---|
